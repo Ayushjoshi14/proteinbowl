@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — PROTEIN BOWL (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="988c6799f1d07358===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173D2B',
+        'on-primary': '#FFFFFF',
+        'deep-green': '#102A20',
+        'on-deep-green': '#FFFFFF',
+        'fresh-lime': '#C8F36B',
+        'on-fresh-lime': '#173D2B',
+        'burnt-orange': '#FF7849',
+        'on-burnt-orange': '#17211B',
+        'surface': '#F8F7F2',
+        'on-surface': '#17211B',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#17211B',
+        'surface-container': '#ECF3E8',
+        'on-surface-container': '#17211B',
+        'surface-muted': '#E8EAE4',
+        'on-surface-muted': '#424941',
+        'secondary-text': '#596058',
+        'muted-text': '#747B72',
+        'outline': '#E8EAE4',
+        'outline-strong': '#C2C9BE',
+        'success': '#278A50',
+        'on-success': '#0C0C0C',
+        'error': '#D94C45',
+        'on-error': '#121212',
+        'primary-10': '#002113',
+        'primary-20': '#103725',
+        'primary-30': '#294E3B',
+        'primary-90': '#C2ECD2',
+        'primary-95': '#D0FBE0',
+        'lime-95': '#D7FF82',
+        'orange-95': '#FFEDE8',
+        'error-95': '#FFEDEB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'gutter-2xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin-mobile': '16px',
+        'page-margin-desktop': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '220ms',
+        'sheet-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col pb-40 overflow-x-hidden">
+    <!-- Announcement Bar -->
+    <div class="bg-deep-green text-on-deep-green py-gutter-xs px-page-margin-mobile text-center">
+      <p class="font-label text-label-sm text-on-deep-green" data-design-text-token="label-sm">
+        Freshly made. Directly delivered. No middlemen.
+      </p>
+    </div>
+
+    <!-- Mobile Top Header Shell (Matched verbatim with Mobile Homepage) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline px-page-margin-mobile py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../mobile-homepage/MobileHomepage.html" class="flex items-center gap-gutter-xs shrink-0">
+        <span class="w-8 h-8 rounded-full bg-primary text-fresh-lime flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">rice_bowl</span>
+        </span>
+        <span class="font-display text-title-md text-primary uppercase" data-design-text-token="title-md">PROTEIN BOWL</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-card border border-outline text-on-surface">
+          <span class="material-symbols-outlined text-primary text-[16px]" aria-hidden="true">location_on</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Area</span>
+          <span class="material-symbols-outlined text-secondary-text text-[16px]" aria-hidden="true">expand_more</span>
+        </button>
+
+        <button type="button" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-card border border-outline text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span id="m-menu-bag-count" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-burnt-orange text-on-burnt-orange font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">2</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin-mobile pt-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Header -->
+      <section>
+        <h1 class="font-display text-display-lg-mobile text-on-surface uppercase" data-design-text-token="display-lg-mobile">WHAT ARE YOU CRAVING TODAY?</h1>
+        <p class="font-body text-body-md text-secondary-text mt-gutter-xs" data-design-text-token="body-md">Freshly made. Seriously delicious.</p>
+      </section>
+
+      <!-- Search -->
+      <div class="relative">
+        <span class="material-symbols-outlined text-secondary-text text-[20px] absolute left-gutter-lg top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+        <input id="m-search" type="search" placeholder="Search bowls, sandwiches, shakes..." oninput="renderMobileMenu()" class="w-full min-h-[48px] pl-12 pr-gutter-lg py-gutter-sm rounded-full bg-surface-card border border-outline-strong text-body-md text-on-surface placeholder:text-muted-text focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+      </div>
+
+      <!-- Category & Diet Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button type="button" onclick="setMobileCat(&#39;All&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-md">All Items</button>
+        <button type="button" onclick="setMobileCat(&#39;Rice Bowls&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Rice Bowls</button>
+        <button type="button" onclick="setMobileCat(&#39;Bowls&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Bowls</button>
+        <button type="button" onclick="setMobileCat(&#39;Sandwiches&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Sandwiches</button>
+        <button type="button" onclick="setMobileCat(&#39;Subs&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Subs</button>
+        <button type="button" onclick="setMobileCat(&#39;Protein Shakes&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Protein Shakes</button>
+        <button type="button" onclick="setMobileCat(&#39;Beverages&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Beverages</button>
+        <button type="button" onclick="setMobileCat(&#39;Fruit Bowls&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Fruit Bowls</button>
+        <button type="button" onclick="setMobileCat(&#39;Desserts&#39;, this)" class="m-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md">Desserts</button>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" id="m-veg" onclick="toggleMobileDiet(&#39;veg&#39;)" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md rounded-full bg-surface-card border border-outline font-label text-label-md">
+          <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+          <span>Veg</span>
+        </button>
+        <button type="button" id="m-nonveg" onclick="toggleMobileDiet(&#39;nonveg&#39;)" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md rounded-full bg-surface-card border border-outline font-label text-label-md">
+          <span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+          <span>Non-Veg</span>
+        </button>
+      </div>
+
+      <!-- Mobile Product List -->
+      <section id="m-menu-list" class="flex flex-col gap-gutter-md"></section>
+    </main>
+
+    <!-- Floating Sticky Mobile Cart Bar -->
+    <div id="sticky-cart-bar" class="fixed bottom-[68px] inset-x-4 z-40">
+      <a href="#" class="bg-primary text-on-primary rounded-full px-gutter-xl py-gutter-md shadow-md flex items-center justify-between gap-gutter-md">
+        <span id="cart-bar-summary" class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">2 items | ₹278</span>
+        <span class="inline-flex items-center gap-gutter-xs bg-fresh-lime text-on-fresh-lime px-gutter-md py-gutter-xs rounded-full font-label text-label-md" data-design-text-token="label-md">
+          View Cart
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+        </span>
+      </a>
+    </div>
+
+    <!-- Sticky Mobile Bottom Navigation Shell -->
+    <nav aria-label="Mobile bottom navigation" class="fixed bottom-0 inset-x-0 z-40 bg-surface-card border-t border-outline px-gutter-md py-gutter-xs grid grid-cols-4 gap-gutter-xs">
+      <a href="../mobile-homepage/MobileHomepage.html" class="flex flex-col items-center justify-center min-h-[48px] text-secondary-text">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center min-h-[48px] text-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant_menu</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center min-h-[48px] text-secondary-text">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center min-h-[48px] text-secondary-text">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="3de1ef732fefa691===../../images/chicken_rice_bowl.jpg|||4f00a06c6ff9e9d0===../../images/cottage_rice_bowl.jpg|||91b2e57ca3d79232===../../images/banana_beast_shake.jpg|||62f468a85578acd5===../../images/cottage_sandwich.jpg|||273fb85c125abe11===../../images/grilled_garden_bliss.jpg|||6fc52d2f6bbe8a2b===../../images/cottage_cheese_crunch.jpg|||e7939f5af185e1e1===../../images/chicken_sandwich.jpg|||011774c5c3022b54===../../images/chicken_subs.jpg|||836fefc8615919e0===../../images/egg_subs.jpg|||ee01da31db6b4a1a===../../images/cottage_subs.jpg|||c0435f6f84bf17e8===../../images/watermelon_thunder.jpg|||b26c9cfe86f14067===../../images/tropical_fruit_medley.jpg|||c0a1b2807f7bc27b===../../images/tiramisu_cup.jpg">
+    const ITEMS = [
+      { id: 'chicken-rice-bowl', name: 'Chicken Rice Bowl', price: 139, category: 'Rice Bowls', diet: 'nonveg', bestseller: true, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA1J1dPqhP53lxP7MGGcYFALEFen0oyuXQn3rWBPomXVDyH6ES0Si2ORY5JVQuKdl9_GWesdRBwUMOmPNdtiP0P1QHizhUT4wlVBHP3ftDSLHl1Vaodl4WIFWvTeCUFql8mKHtr8Us0WS7cII9dwlKV_pzZAwwHausnV2z0bitQpCmG3Cv5H7RwedGiT8NRvFdIZloTjitW9J7MQlhcSqR6wumm4UpkiKhyZ6ODwTx1U9xs8NXVG6j2ZzfN8g', desc: 'A satisfying combination of rice, grilled chicken and fresh vegetables.' },
+      { id: 'cottage-rice-bowl', name: 'Cottage Rice Bowl', price: 139, category: 'Rice Bowls', diet: 'veg', bestseller: true, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBX5kUGq3jbSRtoABnn5HX5vk9H1Ok50jRRrn89h5n41c3oySo_DB_ewdsmejedfOMpUgNv30Gbt82I2UWbm5SnAuNK1Dn514g9P6pzIt04jbReItceOAxMVwfcgw6g0N-1AiOUNCfQ1ZySu77ySwQbUeP_RNP9VFTHr8XTG_L3PGujDXQ0nlXIZN0g0uZKm0vhZM8uuoYYm_AXSsBoyh29KE23bWMAy3uMumARMwstuXZQztntORzFcdg4rQ', desc: 'A comforting rice bowl with cottage cheese and colourful vegetables.' },
+      { id: 'banana-beast', name: 'Banana Beast', price: 159, category: 'Protein Shakes', diet: 'veg', bestseller: true, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAWb8OtyHZTypowTMHkUfFkFpX7cqetPDLHTbsc5sU9wuQ4A9F5dRsS7VsPLOJQXB8Mo6TGUfhIm-NLwpXVQQz9iSFRkjKYVzvNnU_YbFDV5-GuCg5iMkr-iq5I5kL9-cnCfkmYs8kBFrZnGxJfCgVgMHEIVLTaty5n9y_YbveABpNA_kJTYTs-urLhPBrQs7v0TDoSKnruD3grRZdsZC9vFvHALog6TsbgnRnj6HUilA-f8MwuQPyoVbXJ9yQ', desc: 'A creamy banana-based protein shake.' },
+      { id: 'cottage-sandwich', name: 'Cottage Sandwich', price: 89, category: 'Sandwiches', diet: 'veg', bestseller: false, custom: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCKfWX0c20ng2xX4XGN5XaW8HDl6xST_Vat0_6oVhPNXzJOMfPpNMsvxAKW3AWVeKI9KHRPX2M8vzzZmWfTT32xfCNN0zGY1oIEZtEdEdXIE4muMIk3joLw3Sa5DVAVH7m5rBIGKwbn1x3NCLT9904X0tf8ICh7SkR4KnF7l0TX1e0agmx5vAT_qQ9sHjJko5BvA5FOZEt3_xqg165ve5r4Z4BoT7hFiyi-piWqgcuUBgoB4DjwPIlAcuA', desc: 'Toasted cottage cheese sandwich with Peri Peri or BBQ sauces.' },
+      { id: 'grilled-garden-bliss', name: 'Grilled Garden Bliss', price: 119, category: 'Bowls', diet: 'nonveg', bestseller: false, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCAUOWC848nqYgkngI-Rgv1aNs-ogpqPFjo0mUhcclCFCZ68PGP7AOyf1q6GGCtjpxZH004ruBJg0gzsHWGHNJ60Fy9GIr_-0eDfBfAY55YcqibilXyFtr_Glc9_kdqxwBj-tXAfwn_L8tzl03XHEkKw1kjFhWu66qgMAaBF-LKEemXgYNsJWxlwloccW0UJvyc3MvAr5xTJjObgflH5X5yWlwMTwo7EV3VzxAwcGyIjblLA8S48mrr_vyYGinSKA', desc: 'Char-grilled chicken with crisp garden greens.' },
+      { id: 'cottage-cheese-crunch', name: 'Cottage Cheese Crunch', price: 129, category: 'Bowls', diet: 'veg', bestseller: false, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6qSL0DSo6v7UFA21htsUVLdMMXfGGZuuGRe8D5giGg5TVHKRUA5Xcb1J-9Oaj5b6wc8TxUSSPesE8vBb8SLi4BZeG-zmOs4ONsPsXlc6xLGVSrc2eXMLa6HhvgfMzVnvdJpF7lSwl2vP-iuwX8GPA-u5h4K8tuCEE-gzXte1VR8O4f_l1AnX6znvsyHhVrHTAUv5XM_AszPo0JnQ67HBgZYsdHY8lYZqv9BsPpNcFnNJq-U1_Q5g4WimADyvenNI', desc: 'Golden seared cottage cheese salad bowl.' },
+      { id: 'chicken-sandwich', name: 'Chicken Sandwich', price: 89, category: 'Sandwiches', diet: 'nonveg', bestseller: false, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDwkD31S7-esEAtxivTY7ObWJmf7DnzoGAsRL1ad5K764L9f7-8rgoPHZTwPT0Z1uds-ttKg8JRtk4bkFlsDBC5scrY4EhNLRimoSM_KfwribMkHzcsJxX6rYUcpCztxQGazXdzygsn__4-hEY4S4Tp4oBYYSqQqurrXInKsHUqEHuZJD8MSz8vai1X1ec-St9m9HecfESMHExNTQP6Zt7xTaitgloYsM559pytjOTQH3QjtsP_cgWQzees', desc: 'Toasted sandwich with grilled chicken and fresh greens.' },
+      { id: 'chicken-subs', name: 'Chicken Subs', price: null, category: 'Subs', diet: 'nonveg', bestseller: false, custom: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCfrgqK9MMxMsw5pPALJcprgPsSBZmzXTiom_GoyapiGmlSe2azPPrSPwJ8QKTH1f0n6HKqrMMiOhWyYIRr7b8cNsKHg75YTZcJ2HAs4FQoq3lMUcIrA2bwDnX5EmFDmZ5fgV8uN-WNaGb1GtUVIRBwgZBO8qpb8zDE3OLjq0G8Z3oLETXMMcm81RjhpjSB4zo7b2IZX9gxrnpeQxi2k9prnpUbg7D9Hkcld4kpoFMZkii5h7XDhQ', desc: 'Peri Peri / BBQ & owner-configured options.' },
+      { id: 'egg-subs', name: 'Egg Subs', price: 129, category: 'Subs', diet: 'nonveg', bestseller: false, custom: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBsGi76YNV-D_GhYm1iOv4F_g1S92APPtferZiIztEeWN2b59NAAmXgz4n58aqaMy47vYW9FLbgsaoQx4MqlU6A7vyP97zPiZy3Dxh1_QMcBk-1thzTzvQBwlRjfsVdPsMnelZIGYK5SWjpxyhFO4btC0bxEEQG_j973i48bSB08maZoiS1m1mKKlBnZv0iAEIMYlel4UMnFuq40xM-u-fuzp7E5hbJ0rb78RnJ7gjqJuDT', desc: 'Peri Peri / BBQ & owner-configured options.' },
+      { id: 'cottage-subs', name: 'Cottage Subs', price: 129, category: 'Subs', diet: 'veg', bestseller: false, custom: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCEX9NMy_WDkYpCU_xceTQPhWMpI3eJkHWtHiadf-z947P0h7UR-qVihnwJqUsCv_klCipa2YTUBCNgzTIThwtMZQfAghtQBxZcf2nn6GMUWAu4yFJd6sFNqe3bQQYb8ENJgYL6mgXENvCE2m79IThnmCJrzFASskBv44FK_9oScuZSonuhwA_D7p_iYY2JVce7N84nfjft5YRqdhEcQHaSMi1Qy2Tbt_vYqOsaP5ArvEkrFCurUA', desc: 'Peri Peri / BBQ & owner-configured options.' },
+      { id: 'watermelon-thunder', name: 'Water Melon Thunder', price: 99, category: 'Beverages', diet: 'veg', bestseller: false, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAipsPJwHd6qHD9SFCk0ce8veOXFw8wGFm7UKdw1aDjpJUMoJjN7IPpj-QG7bxHS-KiM0yi1b5Snux2J4ol-XtNvQIje1CFNmunF752M5mwtwQcYoeZC9yhQ-fJS_pAlyqxmkbp7sJLL3Iefx9UfCXbV6lPlHiJwfRbGKzmEJlaXbP6v8XCfBW6lJhtCWEkucQ1Rp8YsFaJLM0DfKH8lSGb7uRum4-91de5cvQ3257HhHQSMzK_42SsyEzFEpE', desc: 'Chilled fresh watermelon juice.' },
+      { id: 'tropical-fruit-medley', name: 'Tropical Fruit Medley', price: 99, category: 'Fruit Bowls', diet: 'veg', bestseller: false, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA-tW_MXciJnfK3Yi2HXpkVShyCYKpuMGYz2pykcU4i9yV12O1GBEtrfadaKMqkx68kDlkuiBPKLKaM4JBy92TU5_y-7qT7KmNwKyXwtz7GGgKon5qlq7ghPLd4ABfhf0hKp1uGcMS3CTApQ8qBNp5RUdkcz-4Mtu0-5whTQZ5jiYFnvVJx5YD9ntmX18fm5jnXiEW8-0eSJ4HHi9eWBXUZeHdO9WyFDfDQzb6c6WLyUuCX3jI49dxfmy5Sn5zZcg', desc: 'A refreshing mix of colourful seasonal fruits.' },
+      { id: 'tiramisu', name: 'Tiramisu', price: 120, category: 'Desserts', diet: 'veg', bestseller: false, custom: false, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB6b3GaDbwaJn7q7pYsA4NU74-iVNbQtCxdBak3ECcNQqqstkbLu5RNJdMG2d0qEXiqiihMSTPHoh8SExlAfeBG9s8L7aMOOFmWRSv2is32s4z1EBdfBMrUSWZp8uxD5Fk6i_9wnmQL3_pRKZcfc2xpTwHt2ALOpc_oc3FFglSzpBUPyX5XNgKaYzWtrMiuARzO3R1cjycrzqrhLIxYIDhaUvKKoEWBYcJMmglH5dgVyRLwZNL16A', desc: 'Classic layered café tiramisu.' }
+    ];
+
+    let mCat = 'All';
+    let mDiet = null;
+    const mCart = { 'chicken-rice-bowl': 2 };
+
+    function setMobileCat(cat, btn) {
+      mCat = cat;
+      document.querySelectorAll('.m-cat').forEach(b => {
+        b.className = 'm-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface font-label text-label-md';
+      });
+      btn.className = 'm-cat shrink-0 min-h-[40px] px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-md';
+      renderMobileMenu();
+    }
+
+    function toggleMobileDiet(d) {
+      mDiet = mDiet === d ? null : d;
+      document.getElementById('m-veg').classList.toggle('bg-surface-container', mDiet === 'veg');
+      document.getElementById('m-nonveg').classList.toggle('bg-surface-container', mDiet === 'nonveg');
+      renderMobileMenu();
+    }
+
+    function stepMobile(id, delta) {
+      mCart[id] = Math.max(0, (mCart[id] || 0) + delta);
+      let count = 0;
+      let total = 0;
+      ITEMS.forEach(it => {
+        const q = mCart[it.id] || 0;
+        count += q;
+        if (it.price) total += q * it.price;
+      });
+      document.getElementById('m-menu-bag-count').textContent = String(count);
+      document.getElementById('cart-bar-summary').textContent = `${count} ${count === 1 ? 'item' : 'items'} | ₹${total}`;
+      document.getElementById('sticky-cart-bar').hidden = count === 0;
+      renderMobileMenu();
+    }
+
+    function renderMobileMenu() {
+      const q = document.getElementById('m-search').value.trim().toLowerCase();
+      const filtered = ITEMS.filter(it => {
+        if (mCat !== 'All' && it.category !== mCat) return false;
+        if (mDiet && it.diet !== mDiet) return false;
+        if (q && !it.name.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById('m-menu-list').innerHTML = filtered.map(it => {
+        const qty = mCart[it.id] || 0;
+        const dot = it.diet === 'nonveg'
+          ? '<span class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-error shrink-0" aria-label="Non-Vegetarian"><span class="w-2 h-2 rounded-full bg-error"></span></span>'
+          : '<span class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success shrink-0" aria-label="Vegetarian"><span class="w-2 h-2 rounded-full bg-success"></span></span>';
+        const price = it.price !== null ? `₹${it.price}` : 'Custom price';
+        const ctrl = qty > 0
+          ? `<div class="inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-sm rounded-full bg-primary text-on-primary">
+               <button type="button" onclick="stepMobile('${it.id}', -1)" aria-label="Decrease" class="w-7 h-7 flex items-center justify-center">&minus;</button>
+               <span class="font-label text-label-md tabular-nums">${qty}</span>
+               <button type="button" onclick="stepMobile('${it.id}', 1)" aria-label="Increase" class="w-7 h-7 flex items-center justify-center">+</button>
+             </div>`
+          : `<button type="button" onclick="stepMobile('${it.id}', 1)" class="inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-lg rounded-full bg-fresh-lime text-on-fresh-lime font-label text-label-md">+ Add</button>`;
+        return `
+          <article class="bg-surface-card rounded-xl border border-outline p-gutter-md flex items-stretch gap-gutter-md">
+            <img src="${it.img}" alt="${it.name}" class="w-24 h-24 rounded-md object-cover shrink-0 bg-surface-container">
+            <div class="flex-1 flex flex-col justify-between gap-gutter-xs min-w-0">
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  ${dot}
+                  <h2 class="font-title text-title-md text-on-surface-card">${it.name}</h2>
+                </div>
+                <p class="font-body text-body-sm text-secondary-text line-clamp-2 mt-gutter-xs">${it.desc}</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span class="font-headline text-headline-sm text-on-surface-card tabular-nums">${price}</span>
+                ${ctrl}
+              </div>
+            </div>
+          </article>`;
+      }).join('');
+    }
+    renderMobileMenu();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "PROTEIN BOWL",
+  "description": "Fuel Your Day. Direct food ordering for freshly made protein bowls, toasted sandwiches, subs, protein shakes, fresh juices, fruit bowls, and desserts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

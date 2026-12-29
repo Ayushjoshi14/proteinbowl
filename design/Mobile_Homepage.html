@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROTEIN BOWL — Fuel Your Day. (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="988c6799f1d07358===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173D2B',
+        'on-primary': '#FFFFFF',
+        'deep-green': '#102A20',
+        'on-deep-green': '#FFFFFF',
+        'fresh-lime': '#C8F36B',
+        'on-fresh-lime': '#173D2B',
+        'burnt-orange': '#FF7849',
+        'on-burnt-orange': '#17211B',
+        'surface': '#F8F7F2',
+        'on-surface': '#17211B',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#17211B',
+        'surface-container': '#ECF3E8',
+        'on-surface-container': '#17211B',
+        'surface-muted': '#E8EAE4',
+        'on-surface-muted': '#424941',
+        'secondary-text': '#596058',
+        'muted-text': '#747B72',
+        'outline': '#E8EAE4',
+        'outline-strong': '#C2C9BE',
+        'success': '#278A50',
+        'on-success': '#0C0C0C',
+        'error': '#D94C45',
+        'on-error': '#121212',
+        'primary-10': '#002113',
+        'primary-20': '#103725',
+        'primary-30': '#294E3B',
+        'primary-90': '#C2ECD2',
+        'primary-95': '#D0FBE0',
+        'lime-95': '#D7FF82',
+        'orange-95': '#FFEDE8',
+        'error-95': '#FFEDEB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'gutter-2xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin-mobile': '16px',
+        'page-margin-desktop': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '220ms',
+        'sheet-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col pb-24 overflow-x-hidden">
+    <!-- Announcement Bar -->
+    <div class="bg-deep-green text-on-deep-green py-gutter-xs px-page-margin-mobile text-center">
+      <p class="font-label text-label-sm text-on-deep-green" data-design-text-token="label-sm">
+        Freshly made. Directly delivered. No middlemen.
+      </p>
+    </div>
+
+    <!-- Mobile Top Header Shell -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline px-page-margin-mobile py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="#" class="flex items-center gap-gutter-xs shrink-0">
+        <span class="w-8 h-8 rounded-full bg-primary text-fresh-lime flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">rice_bowl</span>
+        </span>
+        <span class="font-display text-title-md text-primary uppercase" data-design-text-token="title-md">PROTEIN BOWL</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-card border border-outline text-on-surface">
+          <span class="material-symbols-outlined text-primary text-[16px]" aria-hidden="true">location_on</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Area</span>
+          <span class="material-symbols-outlined text-secondary-text text-[16px]" aria-hidden="true">expand_more</span>
+        </button>
+
+        <button type="button" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-card border border-outline text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span id="mobile-bag-count" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-burnt-orange text-on-burnt-orange font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">2</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-section-sm px-page-margin-mobile pt-gutter-lg">
+      <!-- Vertically Stacked Mobile Hero -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col items-start gap-gutter-md">
+          <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container text-primary font-label text-label-sm uppercase" data-design-text-token="label-sm">
+            FRESH FOOD. GOOD MOOD.
+          </span>
+          <h1 class="font-display text-display-xl-mobile text-on-surface uppercase text-balance" data-design-text-token="display-xl-mobile">
+            GOOD FOOD. GOOD MOOD. GOOD <span class="inline-block bg-fresh-lime text-on-fresh-lime px-gutter-sm rounded-sm">FUEL.</span>
+          </h1>
+          <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+            Protein-packed bowls, loaded sandwiches, refreshing shakes and feel-good food — made fresh and delivered straight to you.
+          </p>
+        </div>
+
+        <div class="relative rounded-2xl bg-primary p-gutter-md aspect-square overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCH-1IRAxEyqZeG7NhUZNvATGQ0DKb-FTUQmBJ0vP5pteHYuza8WllioM8G-SfxLKY0pvD0Jr9stVURmE5Yul_usrSlyqga4gvLt0mqajdlkaaBjqnzapwcMq0oesZpPpfoZVDt-y86WirGiyJeKi1ziHvuclv87h7Dq5BzD23lXdkIWh6pYv1w3NuoR7tntnKtHm0DaUuyk4ljvRDteKkYpOiHlt9KhlGs0ImMlRccP1RP4VbVzEOAeuwKEQ" alt="Freshly grilled chicken rice bowl" class="w-full h-full object-cover rounded-xl" data-stitch-original-src="c730c4f3e02cd1eb===../../images/hero_chicken_bowl.jpg">
+          <div class="absolute bottom-gutter-lg left-gutter-lg bg-fresh-lime text-on-fresh-lime rounded-full px-gutter-md py-gutter-xs flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">two_wheeler</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Delivered Direct</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <a href="../mobile-menu/MobileMenu.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary text-center">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Menu</span>
+          </a>
+          <a href="#mobile-bestsellers" class="inline-flex items-center justify-center min-h-[48px] px-gutter-xl py-gutter-md rounded-full bg-surface-card text-primary border border-outline-strong text-center">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Order Your Favourites</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Horizontal Quick Ordering Category Strip -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Categories</h2>
+          <a href="../mobile-menu/MobileMenu.html" class="font-label text-label-md text-primary" data-design-text-token="label-md">View All →</a>
+        </div>
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-primary text-on-primary">
+            <span class="font-label text-label-md" data-design-text-token="label-md">All Items</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Rice Bowls</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Sandwiches</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Subs</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Protein Shakes</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Fresh Juices</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Fruit Bowls</span>
+          </a>
+          <a href="../mobile-menu/MobileMenu.html" class="shrink-0 inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-surface-card border border-outline text-on-surface">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Desserts</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Bestseller Section -->
+      <section id="mobile-bestsellers" class="flex flex-col gap-gutter-lg">
+        <div>
+          <h2 class="font-display text-display-lg-mobile text-on-surface uppercase" data-design-text-token="display-lg-mobile">THE GOOD STUFF.</h2>
+          <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Meet the favourites worth coming back for.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-lg">
+          <article class="bg-surface-card rounded-xl border border-outline overflow-hidden flex flex-col">
+            <div class="relative aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1J1dPqhP53lxP7MGGcYFALEFen0oyuXQn3rWBPomXVDyH6ES0Si2ORY5JVQuKdl9_GWesdRBwUMOmPNdtiP0P1QHizhUT4wlVBHP3ftDSLHl1Vaodl4WIFWvTeCUFql8mKHtr8Us0WS7cII9dwlKV_pzZAwwHausnV2z0bitQpCmG3Cv5H7RwedGiT8NRvFdIZloTjitW9J7MQlhcSqR6wumm4UpkiKhyZ6ODwTx1U9xs8NXVG6j2ZzfN8g" alt="Chicken Rice Bowl" class="w-full h-full object-cover" data-stitch-original-src="3de1ef732fefa691===../../images/chicken_rice_bowl.jpg">
+              <span class="absolute top-gutter-md left-gutter-md px-gutter-sm py-gutter-xs rounded-full bg-fresh-lime text-on-fresh-lime font-label text-label-sm" data-design-text-token="label-sm">Bestseller</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-error shrink-0" aria-label="Non-Vegetarian"><span class="w-2 h-2 rounded-full bg-error"></span></span>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Chicken Rice Bowl</h3>
+              </div>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">A satisfying combination of rice, grilled chicken and fresh vegetables.</p>
+              <div class="pt-gutter-xs flex items-center justify-between">
+                <span class="font-headline text-headline-sm text-on-surface-card tabular-nums" data-design-text-token="headline-sm">₹139</span>
+                <button type="button" onclick="addMobileItem(this, 139)" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-fresh-lime text-on-fresh-lime">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-surface-card rounded-xl border border-outline overflow-hidden flex flex-col">
+            <div class="relative aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX5kUGq3jbSRtoABnn5HX5vk9H1Ok50jRRrn89h5n41c3oySo_DB_ewdsmejedfOMpUgNv30Gbt82I2UWbm5SnAuNK1Dn514g9P6pzIt04jbReItceOAxMVwfcgw6g0N-1AiOUNCfQ1ZySu77ySwQbUeP_RNP9VFTHr8XTG_L3PGujDXQ0nlXIZN0g0uZKm0vhZM8uuoYYm_AXSsBoyh29KE23bWMAy3uMumARMwstuXZQztntORzFcdg4rQ" alt="Cottage Rice Bowl" class="w-full h-full object-cover" data-stitch-original-src="4f00a06c6ff9e9d0===../../images/cottage_rice_bowl.jpg">
+              <span class="absolute top-gutter-md left-gutter-md px-gutter-sm py-gutter-xs rounded-full bg-fresh-lime text-on-fresh-lime font-label text-label-sm" data-design-text-token="label-sm">Bestseller</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success shrink-0" aria-label="Vegetarian"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Cottage Rice Bowl</h3>
+              </div>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">A comforting rice bowl with cottage cheese and colourful vegetables.</p>
+              <div class="pt-gutter-xs flex items-center justify-between">
+                <span class="font-headline text-headline-sm text-on-surface-card tabular-nums" data-design-text-token="headline-sm">₹139</span>
+                <button type="button" onclick="addMobileItem(this, 139)" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full bg-fresh-lime text-on-fresh-lime">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Why Protein Bowl -->
+      <section class="grid grid-cols-2 gap-gutter-md">
+        <div class="bg-surface-card rounded-xl border border-outline p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">skillet</span>
+          <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Made Fresh</h3>
+          <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Prepared after you order.</p>
+        </div>
+        <div class="bg-surface-card rounded-xl border border-outline p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">two_wheeler</span>
+          <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Delivered Direct</h3>
+          <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Delivered by our own team.</p>
+        </div>
+        <div class="bg-surface-card rounded-xl border border-outline p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">eco</span>
+          <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Feel-Good Food</h3>
+          <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Everyday energy.</p>
+        </div>
+        <div class="bg-surface-card rounded-xl border border-outline p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">touch_app</span>
+          <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Easy Ordering</h3>
+          <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Just a few taps.</p>
+        </div>
+      </section>
+
+      <!-- Editorial & Final CTA -->
+      <section class="bg-primary text-on-primary rounded-2xl p-gutter-xl flex flex-col items-start gap-gutter-md mb-gutter-lg">
+        <h2 class="font-display text-headline-lg-mobile text-fresh-lime uppercase text-balance" data-design-text-token="headline-lg-mobile">
+          YOUR NEXT FAVOURITE MEAL IS WAITING.
+        </h2>
+        <p class="font-body text-body-md text-primary-90" data-design-text-token="body-md">
+          Eat Good. Feel Better. Repeat.
+        </p>
+        <a href="../mobile-menu/MobileMenu.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-xl rounded-full bg-fresh-lime text-on-fresh-lime">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Order Now</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Sticky Mobile Bottom Navigation Shell -->
+    <nav aria-label="Mobile bottom navigation" class="fixed bottom-0 inset-x-0 z-40 bg-surface-card border-t border-outline px-gutter-md py-gutter-xs grid grid-cols-4 gap-gutter-xs">
+      <a href="#" class="flex flex-col items-center justify-center min-h-[48px] text-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../mobile-menu/MobileMenu.html" class="flex flex-col items-center justify-center min-h-[48px] text-secondary-text">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center min-h-[48px] text-secondary-text">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center min-h-[48px] text-secondary-text">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    let mCount = 2;
+    function addMobileItem(btn) {
+      mCount += 1;
+      const badge = document.getElementById('mobile-bag-count');
+      if (badge) badge.textContent = String(mCount);
+      btn.innerHTML = '<span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Added</span>';
+    }
+  </script>
+
+
+</body></html>
